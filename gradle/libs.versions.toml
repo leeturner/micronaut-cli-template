@@ -15,7 +15,7 @@ shadow = "9.6.1"
 # Libraries
 strikt = "0.35.1"
 arrow = "2.3.0.1"
-arrow-detekt-rules = "0.3.0"
+arrow-detekt-rules = "0.4.0"
 
 [libraries]
 
